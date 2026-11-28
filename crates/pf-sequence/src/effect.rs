@@ -635,6 +635,7 @@ pub enum EffectKind {
     Circles,
     Pinwheel,
     Snowflakes,
+    Leaves,
     Plasma,
     Butterfly,
     Garlands,
@@ -662,7 +663,7 @@ pub enum EffectKind {
 }
 
 impl EffectKind {
-    pub const ALL: [EffectKind; 44] = [
+    pub const ALL: [EffectKind; 45] = [
         EffectKind::On,
         EffectKind::Off,
         EffectKind::ColorWash,
@@ -683,6 +684,7 @@ impl EffectKind {
         EffectKind::Circles,
         EffectKind::Pinwheel,
         EffectKind::Snowflakes,
+        EffectKind::Leaves,
         EffectKind::Plasma,
         EffectKind::Butterfly,
         EffectKind::Garlands,
@@ -738,6 +740,7 @@ impl EffectKind {
             EffectKind::Circles => "Circles",
             EffectKind::Pinwheel => "Pinwheel",
             EffectKind::Snowflakes => "Snowflakes",
+            EffectKind::Leaves => "Autumn Leaves",
             EffectKind::Plasma => "Plasma",
             EffectKind::Butterfly => "Butterfly",
             EffectKind::Garlands => "Garlands",
@@ -792,6 +795,9 @@ impl EffectKind {
             EffectKind::Circles => "Balls of color moving around the prop, or rings spreading from a point.",
             EffectKind::Pinwheel => "Arms of color turning around a center point, like a pinwheel.",
             EffectKind::Snowflakes => "Snowflakes drifting across the prop, or falling and piling up.",
+            EffectKind::Leaves => {
+                "Autumn leaves falling into a pile, then blowing away when full; repeats on matrices and pillars."
+            }
             EffectKind::Plasma => "Swirling waves of color flowing over the prop.",
             EffectKind::Butterfly => "Shifting patterns of color, like a butterfly's wings.",
             EffectKind::Garlands => "Rows of swags stacking up the prop, one after another.",
@@ -866,6 +872,7 @@ impl EffectKind {
             EffectKind::Circles => CirclesParams::SETTINGS,
             EffectKind::Pinwheel => PinwheelParams::SETTINGS,
             EffectKind::Snowflakes => SnowflakesParams::SETTINGS,
+            EffectKind::Leaves => LeavesParams::SETTINGS,
             EffectKind::Plasma => PlasmaParams::SETTINGS,
             EffectKind::Butterfly => ButterflyParams::SETTINGS,
             EffectKind::Garlands => GarlandsParams::SETTINGS,
@@ -920,6 +927,7 @@ pub enum EffectParams {
     Circles(CirclesParams),
     Pinwheel(PinwheelParams),
     Snowflakes(SnowflakesParams),
+    Leaves(LeavesParams),
     Plasma(PlasmaParams),
     Butterfly(ButterflyParams),
     Garlands(GarlandsParams),
@@ -969,6 +977,7 @@ impl EffectParams {
             EffectParams::Circles(_) => EffectKind::Circles,
             EffectParams::Pinwheel(_) => EffectKind::Pinwheel,
             EffectParams::Snowflakes(_) => EffectKind::Snowflakes,
+            EffectParams::Leaves(_) => EffectKind::Leaves,
             EffectParams::Plasma(_) => EffectKind::Plasma,
             EffectParams::Butterfly(_) => EffectKind::Butterfly,
             EffectParams::Garlands(_) => EffectKind::Garlands,
@@ -1019,6 +1028,7 @@ impl EffectParams {
             EffectKind::Circles => EffectParams::Circles(CirclesParams::default()),
             EffectKind::Pinwheel => EffectParams::Pinwheel(PinwheelParams::default()),
             EffectKind::Snowflakes => EffectParams::Snowflakes(SnowflakesParams::default()),
+            EffectKind::Leaves => EffectParams::Leaves(LeavesParams::default()),
             EffectKind::Plasma => EffectParams::Plasma(PlasmaParams::default()),
             EffectKind::Butterfly => EffectParams::Butterfly(ButterflyParams::default()),
             EffectKind::Garlands => EffectParams::Garlands(GarlandsParams::default()),
@@ -1070,6 +1080,7 @@ impl EffectParams {
             EffectParams::Circles(p) => p.sanitize(),
             EffectParams::Pinwheel(p) => p.sanitize(),
             EffectParams::Snowflakes(p) => p.sanitize(),
+            EffectParams::Leaves(p) => p.sanitize(),
             EffectParams::Plasma(p) => p.sanitize(),
             EffectParams::Butterfly(p) => p.sanitize(),
             EffectParams::Garlands(p) => p.sanitize(),
@@ -1127,6 +1138,7 @@ impl EffectParams {
             EffectParams::Circles(p) => p.number(key),
             EffectParams::Pinwheel(p) => p.number(key),
             EffectParams::Snowflakes(p) => p.number(key),
+            EffectParams::Leaves(p) => p.number(key),
             EffectParams::Plasma(p) => p.number(key),
             EffectParams::Butterfly(p) => p.number(key),
             EffectParams::Garlands(p) => p.number(key),
@@ -1178,6 +1190,7 @@ impl EffectParams {
             EffectParams::Circles(p) => p.set_number(key, value),
             EffectParams::Pinwheel(p) => p.set_number(key, value),
             EffectParams::Snowflakes(p) => p.set_number(key, value),
+            EffectParams::Leaves(p) => p.set_number(key, value),
             EffectParams::Plasma(p) => p.set_number(key, value),
             EffectParams::Butterfly(p) => p.set_number(key, value),
             EffectParams::Garlands(p) => p.set_number(key, value),
@@ -1228,6 +1241,7 @@ impl EffectParams {
             EffectParams::Circles(p) => p.setting_problem(),
             EffectParams::Pinwheel(p) => p.setting_problem(),
             EffectParams::Snowflakes(p) => p.setting_problem(),
+            EffectParams::Leaves(p) => p.setting_problem(),
             EffectParams::Plasma(p) => p.setting_problem(),
             EffectParams::Butterfly(p) => p.setting_problem(),
             EffectParams::Garlands(p) => p.setting_problem(),
@@ -3028,6 +3042,41 @@ effect_params! {
         stagger: f32 = 0.0 => "stagger", "Stagger", number(0.0, 100.0, 1.0, "%");
         /// Which way a staggered change travels.
         direction: Sweep = Sweep::LeftToRight => "direction", "Stagger direction", choice, more;
+    }
+}
+
+/// Which way the gust carries the leaf pile.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Default, Serialize, Deserialize)]
+#[cfg_attr(feature = "schema", derive(schemars::JsonSchema))]
+#[serde(rename_all = "camelCase")]
+pub enum LeavesWind {
+    Left,
+    #[default]
+    Right,
+}
+
+choices!(LeavesWind { "left" => "Left", "right" => "Right" });
+
+effect_params! {
+    /// Leaves tumble down, settle from the bottom, then a gust clears the full pile and repeats.
+    #[derive(Copy)]
+    pub struct LeavesParams {
+        /// Seconds from an empty prop to a full pile.
+        fill_time: f32 = 12.0 => "fillTime", "Fill time", number(2.0, 120.0, 0.5, "seconds");
+        /// Seconds for the gust to carry the pile off the prop.
+        blow_time: f32 = 3.0 => "blowTime", "Blow-away time", number(0.5, 20.0, 0.25, "seconds");
+        /// How high the pile grows before the gust starts.
+        pile_height: f32 = 100.0 => "pileHeight", "Pile height", number(10.0, 100.0, 1.0, "%");
+        /// Leaf size in matrix cells; two to three suits narrow pillars.
+        size: f32 = 2.0 => "size", "Leaf size", number(1.0, 12.0, 0.25, "pixels");
+        /// Trips down the prop per second while falling.
+        speed: f32 = 0.5 => "speed", "Fall speed", number(0.1, 3.0, 0.05, "per second");
+        /// How far leaves flutter sideways as they fall.
+        flutter: f32 = 0.5 => "flutter", "Flutter", number(0.0, 1.0, 0.05);
+        /// The direction of the clearing gust.
+        wind: LeavesWind = LeavesWind::Right => "wind", "Wind direction", choice;
+        /// Use the palette instead of the leaves' reds, oranges, golds, and browns.
+        use_palette: bool = false => "usePalette", "Palette colors", toggle;
     }
 }
 

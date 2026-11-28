@@ -24,6 +24,7 @@ use crate::geometry::Members;
 use crate::geometry::Pixel;
 use crate::glsl::Glsl;
 pub use crate::impact::Impact;
+pub use crate::leaves::Leaves;
 pub use crate::life::Life;
 pub use crate::lightning::Lightning;
 pub use crate::lines::Lines;
@@ -1108,6 +1109,7 @@ pub enum Shader {
     Circles(Circles),
     Pinwheel(Pinwheel),
     Snowflakes(Snowflakes),
+    Leaves(Leaves),
     Plasma(Plasma),
     Butterfly(Butterfly),
     Garlands(Garlands),
@@ -1228,6 +1230,7 @@ impl Shader {
             EffectParams::Snowflakes(p) if p.motion == pf_sequence::SnowflakesMotion::Blowing => {
                 Shader::Snowflakes(Snowflakes::blowing(p, time, colors, seed, canvas))
             }
+            EffectParams::Leaves(p) => Shader::Leaves(Leaves::new(p, time, colors, seed, canvas)),
             EffectParams::Plasma(p) => Shader::Plasma(Plasma::new(p, time, colors, canvas)),
             EffectParams::Butterfly(p) => Shader::Butterfly(Butterfly::new(p, time, colors, canvas)),
             EffectParams::Garlands(p) => Shader::Garlands(Garlands::new(p, time, colors, canvas)),
@@ -1289,6 +1292,7 @@ impl Shader {
             Shader::Circles(s) => each.visit(s),
             Shader::Pinwheel(s) => each.visit(s),
             Shader::Snowflakes(s) => each.visit(s),
+            Shader::Leaves(s) => each.visit(s),
             Shader::Plasma(s) => each.visit(s),
             Shader::Butterfly(s) => each.visit(s),
             Shader::Garlands(s) => each.visit(s),

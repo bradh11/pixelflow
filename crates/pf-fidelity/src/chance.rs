@@ -111,6 +111,7 @@ fn of_kind(params: &EffectParams) -> Declared {
             moments("each meteor falls in a chance lane, starting at a chance moment")
         }
         EffectParams::Snowflakes(_) => moments("its flakes are scattered by chance"),
+        EffectParams::Leaves(_) => drawn("its leaves flutter in chance lanes and colors; the pile and gust keep time"),
         EffectParams::Lines(_) => {
             moments("its lines start in chance places and head off in chance directions")
         }
@@ -298,6 +299,7 @@ mod tests {
                 EffectKind::Twinkle,
                 EffectKind::Strobe,
                 EffectKind::Fire,
+                EffectKind::Leaves,
                 EffectKind::Life,
                 EffectKind::Faces,
             ]

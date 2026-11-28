@@ -1812,6 +1812,102 @@
     ]
   },
   {
+    "description": "Autumn leaves falling into a pile, then blowing away when full; repeats on matrices and pillars.",
+    "kind": "leaves",
+    "label": "Autumn Leaves",
+    "settings": [
+      {
+        "default": 12.0,
+        "description": "Seconds from an empty prop to a full pile.",
+        "key": "fillTime",
+        "label": "Fill time",
+        "max": 120.0,
+        "min": 2.0,
+        "step": 0.5,
+        "type": "number",
+        "unit": "seconds"
+      },
+      {
+        "default": 3.0,
+        "description": "Seconds for the gust to carry the pile off the prop.",
+        "key": "blowTime",
+        "label": "Blow-away time",
+        "max": 20.0,
+        "min": 0.5,
+        "step": 0.25,
+        "type": "number",
+        "unit": "seconds"
+      },
+      {
+        "default": 100.0,
+        "description": "How high the pile grows before the gust starts.",
+        "key": "pileHeight",
+        "label": "Pile height",
+        "max": 100.0,
+        "min": 10.0,
+        "step": 1.0,
+        "type": "number",
+        "unit": "%"
+      },
+      {
+        "default": 2.0,
+        "description": "Leaf size in matrix cells; two to three suits narrow pillars.",
+        "key": "size",
+        "label": "Leaf size",
+        "max": 12.0,
+        "min": 1.0,
+        "step": 0.25,
+        "type": "number",
+        "unit": "pixels"
+      },
+      {
+        "default": 0.5,
+        "description": "Trips down the prop per second while falling.",
+        "key": "speed",
+        "label": "Fall speed",
+        "max": 3.0,
+        "min": 0.1,
+        "step": 0.05,
+        "type": "number",
+        "unit": "per second"
+      },
+      {
+        "default": 0.5,
+        "description": "How far leaves flutter sideways as they fall.",
+        "key": "flutter",
+        "label": "Flutter",
+        "max": 1.0,
+        "min": 0.0,
+        "step": 0.05,
+        "type": "number"
+      },
+      {
+        "default": "right",
+        "description": "The direction of the clearing gust.",
+        "key": "wind",
+        "label": "Wind direction",
+        "options": [
+          {
+            "label": "Left",
+            "value": "left"
+          },
+          {
+            "label": "Right",
+            "value": "right"
+          }
+        ],
+        "type": "choice"
+      },
+      {
+        "default": false,
+        "description": "Use the palette instead of the leaves' reds, oranges, golds, and browns.",
+        "key": "usePalette",
+        "label": "Palette colors",
+        "type": "bool"
+      }
+    ]
+  },
+  {
     "description": "Swirling waves of color flowing over the prop.",
     "kind": "plasma",
     "label": "Plasma",

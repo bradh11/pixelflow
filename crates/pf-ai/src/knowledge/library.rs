@@ -72,6 +72,7 @@ pub fn effect_source(kind: EffectKind) -> &'static str {
         EffectKind::Circles => include_str!("../../guides/effects/circles.md"),
         EffectKind::Pinwheel => include_str!("../../guides/effects/pinwheel.md"),
         EffectKind::Snowflakes => include_str!("../../guides/effects/snowflakes.md"),
+        EffectKind::Leaves => include_str!("../../guides/effects/leaves.md"),
         EffectKind::Plasma => include_str!("../../guides/effects/plasma.md"),
         EffectKind::Butterfly => include_str!("../../guides/effects/butterfly.md"),
         EffectKind::Garlands => include_str!("../../guides/effects/garlands.md"),

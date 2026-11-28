@@ -148,7 +148,7 @@ describe("MemorySequencer", () => {
   it("serves the engine's effect catalog and builds default settings from it", async () => {
     const seq = new MemorySequencer();
     const catalog = await seq.effectCatalog();
-    expect(catalog.map((e) => e.kind)).toHaveLength(44);
+    expect(catalog.map((e) => e.kind)).toHaveLength(45);
     const chase = catalog.find((e) => e.kind === "chase")!;
     expect(chase.settings.find((s) => s.key === "speed")).toMatchObject({ type: "number", min: 0, max: 50, default: 1 });
     expect(defaultParams(chase)).toEqual({
@@ -162,6 +162,8 @@ describe("MemorySequencer", () => {
       timingTrack: null,
     });
     expect(EFFECT_CATALOG.find((e) => e.kind === "off")!.settings).toEqual([]);
+    const leaves = defaultParams(catalog.find((e) => e.kind === "leaves")!);
+    expect(leaves).toMatchObject({ kind: "leaves", fillTime: 12, blowTime: 3, pileHeight: 100, size: 2, usePalette: false });
   });
 
   it("reports export progress and can cancel an export", async () => {

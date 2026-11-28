@@ -27,6 +27,7 @@ export type EffectKind =
   | "circles"
   | "pinwheel"
   | "snowflakes"
+  | "leaves"
   | "plasma"
   | "butterfly"
   | "garlands"
@@ -408,6 +409,17 @@ export type EffectParams =
     }
   | { kind: "sing"; mode?: "mouth" | "wordPop" | "barMouth" | "karaoke"; timingTrack?: Uuid | null; min?: number }
   | { kind: "colorShift"; ease?: "instant" | "linear" | "smooth"; duration?: number; stagger?: number; direction?: Sweep }
+  | {
+      kind: "leaves";
+      fillTime?: number;
+      blowTime?: number;
+      pileHeight?: number;
+      size?: number;
+      speed?: number;
+      flutter?: number;
+      wind?: "left" | "right";
+      usePalette?: boolean;
+    }
   | {
       kind: "dancer";
       character?: DancerCharacter;
@@ -1265,6 +1277,7 @@ export const EFFECT_KINDS: { kind: EffectKind; label: string }[] = [
   { kind: "circles", label: "Circles" },
   { kind: "pinwheel", label: "Pinwheel" },
   { kind: "snowflakes", label: "Snowflakes" },
+  { kind: "leaves", label: "Autumn Leaves" },
   { kind: "plasma", label: "Plasma" },
   { kind: "butterfly", label: "Butterfly" },
   { kind: "garlands", label: "Garlands" },

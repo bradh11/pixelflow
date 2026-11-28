@@ -111,7 +111,7 @@ fn union_members() {
     all(
         "sequence.EffectKind",
         every!(pf_sequence::EffectKind: On, Off, ColorWash, Fade, Chase, Bars, Wave, Twinkle, Shimmer, Strobe, Spiral,
-            Fire, Meteors, Ripple, Shape, Fan, Morph, Circles, Pinwheel, Snowflakes, Plasma, Butterfly, Garlands,
+            Fire, Meteors, Ripple, Shape, Fan, Morph, Circles, Pinwheel, Snowflakes, Leaves, Plasma, Butterfly, Garlands,
             Lines, Life, Tendril, Text, Faces, VuMeter, Impact, Wipe, Lightning, Pulse, Sing, ColorShift, Dancer,
             Picture, Shockwave, Fill, Fireworks, Shader, Dmx, MovingHead, Servo),
     );

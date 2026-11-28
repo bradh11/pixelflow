@@ -564,7 +564,17 @@
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000021",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": { "colors": "palette", "density": 1, "kind": "plasma", "speed": 10.0, "twist": 1 },
+              "params": {
+                "blowTime": 3.0,
+                "fillTime": 12.0,
+                "flutter": 0.5,
+                "kind": "leaves",
+                "pileHeight": 100.0,
+                "size": 2.0,
+                "speed": 0.5,
+                "usePalette": false,
+                "wind": "right"
+              },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
               "startMs": 20000
@@ -582,15 +592,7 @@
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000022",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": {
-                "chunks": 1,
-                "colors": "rainbow",
-                "direction": "forward",
-                "kind": "butterfly",
-                "pattern": 1,
-                "skip": 2,
-                "speed": 10.0
-              },
+              "params": { "colors": "palette", "density": 1, "kind": "plasma", "speed": 10.0, "twist": 1 },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
               "startMs": 21000
@@ -609,11 +611,13 @@
               "id": "55555555-0000-4000-8000-000000000023",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "cycles": 1.0,
-                "direction": "up",
-                "kind": "garlands",
-                "shape": "straight",
-                "spacing": 10.0
+                "chunks": 1,
+                "colors": "rainbow",
+                "direction": "forward",
+                "kind": "butterfly",
+                "pattern": 1,
+                "skip": 2,
+                "speed": 10.0
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -633,13 +637,11 @@
               "id": "55555555-0000-4000-8000-000000000024",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "count": 2,
-                "fadeTrails": true,
-                "kind": "lines",
-                "points": 3,
-                "speed": 1.0,
-                "thickness": 1,
-                "trails": 0
+                "cycles": 1.0,
+                "direction": "up",
+                "kind": "garlands",
+                "shape": "straight",
+                "spacing": 10.0
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -658,7 +660,15 @@
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000025",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": { "density": 50, "kind": "life", "rules": "classic", "speed": 10 },
+              "params": {
+                "count": 2,
+                "fadeTrails": true,
+                "kind": "lines",
+                "points": 3,
+                "speed": 1.0,
+                "thickness": 1,
+                "trails": 0
+              },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
               "startMs": 24000
@@ -675,6 +685,24 @@
               "fadeInMs": 0,
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000026",
+              "palette": { "colors": ["#ff0000", "#00ff00"] },
+              "params": { "density": 50, "kind": "life", "rules": "classic", "speed": 10 },
+              "sparkleColor": "#ffffff",
+              "sparkles": 0,
+              "startMs": 25000
+            },
+            "index": 25,
+            "layer": 0,
+            "row": "44444444-0000-4000-8000-000000000001"
+          },
+          {
+            "effect": {
+              "blend": "normal",
+              "blur": 0,
+              "endMs": 27000,
+              "fadeInMs": 0,
+              "fadeOutMs": 0,
+              "id": "55555555-0000-4000-8000-000000000027",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "dampening": 10,
@@ -694,9 +722,9 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 25000
+              "startMs": 26000
             },
-            "index": 25,
+            "index": 26,
             "layer": 0,
             "row": "44444444-0000-4000-8000-000000000001"
           },
@@ -704,10 +732,10 @@
             "effect": {
               "blend": "normal",
               "blur": 0,
-              "endMs": 27000,
+              "endMs": 28000,
               "fadeInMs": 0,
               "fadeOutMs": 0,
-              "id": "55555555-0000-4000-8000-000000000027",
+              "id": "55555555-0000-4000-8000-000000000028",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "bold": false,
@@ -731,31 +759,6 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 26000
-            },
-            "index": 26,
-            "layer": 0,
-            "row": "44444444-0000-4000-8000-000000000001"
-          },
-          {
-            "effect": {
-              "blend": "normal",
-              "blur": 0,
-              "endMs": 28000,
-              "fadeInMs": 0,
-              "fadeOutMs": 0,
-              "id": "55555555-0000-4000-8000-000000000028",
-              "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": {
-                "colors": "face",
-                "eyes": "auto",
-                "face": "",
-                "kind": "faces",
-                "outline": false,
-                "timingTrack": null
-              },
-              "sparkleColor": "#ffffff",
-              "sparkles": 0,
               "startMs": 27000
             },
             "index": 27,
@@ -772,20 +775,12 @@
               "id": "55555555-0000-4000-8000-000000000029",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "bars": 6,
-                "endNote": 84,
-                "filter": "",
-                "gain": 0.0,
-                "kind": "vuMeter",
-                "logX": false,
-                "meter": "spectrogram",
-                "sensitivity": 70,
-                "shape": "circle",
-                "slowFalls": true,
-                "startNote": 36,
-                "timingTrack": null,
-                "xOffset": 0.0,
-                "yOffset": 0.0
+                "colors": "face",
+                "eyes": "auto",
+                "face": "",
+                "kind": "faces",
+                "outline": false,
+                "timingTrack": null
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -805,14 +800,20 @@
               "id": "55555555-0000-4000-8000-000000000030",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "bloom": 0.0,
-                "centerX": 50.0,
-                "centerY": 50.0,
-                "color": "white",
-                "colorShift": false,
-                "decay": "exponential",
-                "hold": 0.0,
-                "kind": "impact"
+                "bars": 6,
+                "endNote": 84,
+                "filter": "",
+                "gain": 0.0,
+                "kind": "vuMeter",
+                "logX": false,
+                "meter": "spectrogram",
+                "sensitivity": 70,
+                "shape": "circle",
+                "slowFalls": true,
+                "startNote": 36,
+                "timingTrack": null,
+                "xOffset": 0.0,
+                "yOffset": 0.0
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -832,12 +833,14 @@
               "id": "55555555-0000-4000-8000-000000000031",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "band": 0.0,
-                "direction": "leftToRight",
-                "duration": 50.0,
-                "kind": "wipe",
-                "mode": "on",
-                "softness": 0.1
+                "bloom": 0.0,
+                "centerX": 50.0,
+                "centerY": 50.0,
+                "color": "white",
+                "colorShift": false,
+                "decay": "exponential",
+                "hold": 0.0,
+                "kind": "impact"
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -857,13 +860,12 @@
               "id": "55555555-0000-4000-8000-000000000032",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "branches": 0.3,
-                "density": 1.0,
-                "flashOnly": false,
-                "glow": 0.25,
-                "kind": "lightning",
-                "segments": 8,
-                "thickness": 1
+                "band": 0.0,
+                "direction": "leftToRight",
+                "duration": 50.0,
+                "kind": "wipe",
+                "mode": "on",
+                "softness": 0.1
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -883,14 +885,13 @@
               "id": "55555555-0000-4000-8000-000000000033",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "attack": 20.0,
-                "kind": "pulse",
-                "max": 1.0,
-                "min": 0.1,
-                "release": 250.0,
-                "shape": "sine",
-                "source": "marks",
-                "timingTrack": null
+                "branches": 0.3,
+                "density": 1.0,
+                "flashOnly": false,
+                "glow": 0.25,
+                "kind": "lightning",
+                "segments": 8,
+                "thickness": 1
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -909,7 +910,16 @@
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000034",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": { "kind": "sing", "min": 0.0, "mode": "mouth", "timingTrack": null },
+              "params": {
+                "attack": 20.0,
+                "kind": "pulse",
+                "max": 1.0,
+                "min": 0.1,
+                "release": 250.0,
+                "shape": "sine",
+                "source": "marks",
+                "timingTrack": null
+              },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
               "startMs": 33000
@@ -927,13 +937,7 @@
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000035",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": {
-                "direction": "leftToRight",
-                "duration": 25.0,
-                "ease": "smooth",
-                "kind": "colorShift",
-                "stagger": 0.0
-              },
+              "params": { "kind": "sing", "min": 0.0, "mode": "mouth", "timingTrack": null },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
               "startMs": 34000
@@ -950,6 +954,30 @@
               "fadeInMs": 0,
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000036",
+              "palette": { "colors": ["#ff0000", "#00ff00"] },
+              "params": {
+                "direction": "leftToRight",
+                "duration": 25.0,
+                "ease": "smooth",
+                "kind": "colorShift",
+                "stagger": 0.0
+              },
+              "sparkleColor": "#ffffff",
+              "sparkles": 0,
+              "startMs": 35000
+            },
+            "index": 35,
+            "layer": 0,
+            "row": "44444444-0000-4000-8000-000000000001"
+          },
+          {
+            "effect": {
+              "blend": "normal",
+              "blur": 0,
+              "endMs": 37000,
+              "fadeInMs": 0,
+              "fadeOutMs": 0,
+              "id": "55555555-0000-4000-8000-000000000037",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "background": "off",
@@ -970,9 +998,9 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 35000
+              "startMs": 36000
             },
-            "index": 35,
+            "index": 36,
             "layer": 0,
             "row": "44444444-0000-4000-8000-000000000001"
           },
@@ -980,10 +1008,10 @@
             "effect": {
               "blend": "normal",
               "blur": 0,
-              "endMs": 37000,
+              "endMs": 38000,
               "fadeInMs": 0,
               "fadeOutMs": 0,
-              "id": "55555555-0000-4000-8000-000000000037",
+              "id": "55555555-0000-4000-8000-000000000038",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "blackLevel": 0.0,
@@ -1008,36 +1036,6 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 36000
-            },
-            "index": 36,
-            "layer": 0,
-            "row": "44444444-0000-4000-8000-000000000001"
-          },
-          {
-            "effect": {
-              "blend": "normal",
-              "blur": 0,
-              "endMs": 38000,
-              "fadeInMs": 0,
-              "fadeOutMs": 0,
-              "id": "55555555-0000-4000-8000-000000000038",
-              "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": {
-                "acceleration": 0.0,
-                "blendEdges": true,
-                "centerX": 50.0,
-                "centerY": 50.0,
-                "cycles": 1,
-                "endRadius": 100.0,
-                "endWidth": 10.0,
-                "kind": "shockwave",
-                "scale": true,
-                "startRadius": 1.0,
-                "startWidth": 5.0
-              },
-              "sparkleColor": "#ffffff",
-              "sparkles": 0,
               "startMs": 37000
             },
             "index": 37,
@@ -1054,15 +1052,17 @@
               "id": "55555555-0000-4000-8000-000000000039",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
-                "bandSize": 0.0,
-                "colorByTime": false,
-                "direction": "up",
-                "kind": "fill",
-                "offset": 0.0,
-                "offsetInCells": true,
-                "position": 100.0,
-                "skipSize": 0.0,
-                "wrap": true
+                "acceleration": 0.0,
+                "blendEdges": true,
+                "centerX": 50.0,
+                "centerY": 50.0,
+                "cycles": 1,
+                "endRadius": 100.0,
+                "endWidth": 10.0,
+                "kind": "shockwave",
+                "scale": true,
+                "startRadius": 1.0,
+                "startWidth": 5.0
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
@@ -1080,6 +1080,34 @@
               "fadeInMs": 0,
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000040",
+              "palette": { "colors": ["#ff0000", "#00ff00"] },
+              "params": {
+                "bandSize": 0.0,
+                "colorByTime": false,
+                "direction": "up",
+                "kind": "fill",
+                "offset": 0.0,
+                "offsetInCells": true,
+                "position": 100.0,
+                "skipSize": 0.0,
+                "wrap": true
+              },
+              "sparkleColor": "#ffffff",
+              "sparkles": 0,
+              "startMs": 39000
+            },
+            "index": 39,
+            "layer": 0,
+            "row": "44444444-0000-4000-8000-000000000001"
+          },
+          {
+            "effect": {
+              "blend": "normal",
+              "blur": 0,
+              "endMs": 41000,
+              "fadeInMs": 0,
+              "fadeOutMs": 0,
+              "id": "55555555-0000-4000-8000-000000000041",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "centerX": 50.0,
@@ -1103,33 +1131,6 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 39000
-            },
-            "index": 39,
-            "layer": 0,
-            "row": "44444444-0000-4000-8000-000000000001"
-          },
-          {
-            "effect": {
-              "blend": "normal",
-              "blur": 0,
-              "endMs": 41000,
-              "fadeInMs": 0,
-              "fadeOutMs": 0,
-              "id": "55555555-0000-4000-8000-000000000041",
-              "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": {
-                "file": "pixelflow:aurora",
-                "inputs": {},
-                "kind": "shader",
-                "leadIn": 0.0,
-                "offsetX": 0.0,
-                "offsetY": 0.0,
-                "speed": 1.0,
-                "zoom": 0.0
-              },
-              "sparkleColor": "#ffffff",
-              "sparkles": 0,
               "startMs": 40000
             },
             "index": 40,
@@ -1145,7 +1146,16 @@
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000042",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
-              "params": { "channels": {}, "kind": "dmx" },
+              "params": {
+                "file": "pixelflow:aurora",
+                "inputs": {},
+                "kind": "shader",
+                "leadIn": 0.0,
+                "offsetX": 0.0,
+                "offsetY": 0.0,
+                "speed": 1.0,
+                "zoom": 0.0
+              },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
               "startMs": 41000
@@ -1162,6 +1172,24 @@
               "fadeInMs": 0,
               "fadeOutMs": 0,
               "id": "55555555-0000-4000-8000-000000000043",
+              "palette": { "colors": ["#ff0000", "#00ff00"] },
+              "params": { "channels": {}, "kind": "dmx" },
+              "sparkleColor": "#ffffff",
+              "sparkles": 0,
+              "startMs": 42000
+            },
+            "index": 42,
+            "layer": 0,
+            "row": "44444444-0000-4000-8000-000000000001"
+          },
+          {
+            "effect": {
+              "blend": "normal",
+              "blur": 0,
+              "endMs": 44000,
+              "fadeInMs": 0,
+              "fadeOutMs": 0,
+              "id": "55555555-0000-4000-8000-000000000044",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "color": "first",
@@ -1183,9 +1211,9 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 42000
+              "startMs": 43000
             },
-            "index": 42,
+            "index": 43,
             "layer": 0,
             "row": "44444444-0000-4000-8000-000000000001"
           },
@@ -1193,10 +1221,10 @@
             "effect": {
               "blend": "normal",
               "blur": 0,
-              "endMs": 44000,
+              "endMs": 45000,
               "fadeInMs": 0,
               "fadeOutMs": 0,
-              "id": "55555555-0000-4000-8000-000000000044",
+              "id": "55555555-0000-4000-8000-000000000045",
               "palette": { "colors": ["#ff0000", "#00ff00"] },
               "params": {
                 "delay": 0.0,
@@ -1211,9 +1239,9 @@
               },
               "sparkleColor": "#ffffff",
               "sparkles": 0,
-              "startMs": 43000
+              "startMs": 44000
             },
-            "index": 43,
+            "index": 44,
             "layer": 0,
             "row": "44444444-0000-4000-8000-000000000001"
           }
@@ -1230,38 +1258,44 @@
       "dirty": true,
       "issues": [
         {
-          "effect": "55555555-0000-4000-8000-000000000028",
-          "message": "The Faces effect at 0:27.000 on 'Strip' (layer 1) has no timing track, so the mouth stays at rest.",
+          "effect": "55555555-0000-4000-8000-000000000029",
+          "message": "The Faces effect at 0:28.000 on 'Strip' (layer 1) has no timing track, so the mouth stays at rest.",
           "row": "44444444-0000-4000-8000-000000000001",
           "severity": "warning"
         },
         {
-          "effect": "55555555-0000-4000-8000-000000000037",
-          "message": "The Picture effect at 0:36.000 on 'Strip' (layer 1) has no picture yet, so it shows nothing. Choose one in its settings.",
+          "effect": "55555555-0000-4000-8000-000000000038",
+          "message": "The Picture effect at 0:37.000 on 'Strip' (layer 1) has no picture yet, so it shows nothing. Choose one in its settings.",
           "row": "44444444-0000-4000-8000-000000000001",
           "severity": "warning"
         },
         {
           "effect": "55555555-0000-4000-8000-000000000041",
-          "message": "The Shader effect at 0:40.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
+          "message": "The Fireworks effect at 0:40.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
           "row": "44444444-0000-4000-8000-000000000001",
           "severity": "warning"
         },
         {
           "effect": "55555555-0000-4000-8000-000000000042",
-          "message": "The DMX effect at 0:41.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
+          "message": "The Shader effect at 0:41.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
           "row": "44444444-0000-4000-8000-000000000001",
           "severity": "warning"
         },
         {
           "effect": "55555555-0000-4000-8000-000000000043",
-          "message": "The Moving Head effect at 0:42.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
+          "message": "The DMX effect at 0:42.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
           "row": "44444444-0000-4000-8000-000000000001",
           "severity": "warning"
         },
         {
           "effect": "55555555-0000-4000-8000-000000000044",
-          "message": "The Servo effect at 0:43.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
+          "message": "The Moving Head effect at 0:43.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
+          "row": "44444444-0000-4000-8000-000000000001",
+          "severity": "warning"
+        },
+        {
+          "effect": "55555555-0000-4000-8000-000000000045",
+          "message": "The Servo effect at 0:44.000 on 'Strip' (layer 1) starts after the sequence ends (0:40.000), so it never shows.",
           "row": "44444444-0000-4000-8000-000000000001",
           "severity": "warning"
         }

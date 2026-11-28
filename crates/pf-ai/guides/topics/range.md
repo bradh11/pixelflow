@@ -61,6 +61,7 @@ Three effects act only on DMX fixtures, on their own rows or in any group that h
 - `fire` (string, arch, matrix, tree, house): flames, from a low hearth to the whole house burning. "A low hearth fire".
 - `meteors` (string, arch, matrix, tree, house): streaks falling or rising: rain, snow, sparks, a comet along a roofline. "Icy rain".
 - `snowflakes` (string, arch, matrix, tree, house): falling snow, drifting flakes, a drift piling up at the end. "Gentle snowfall".
+- `leaves` (matrix, tree): warm autumn leaves falling, piling up, then blowing away; a seasonal pillar scene or a quiet instrumental. "Autumn leaves filling a pillar".
 - `shape` (string, arch, matrix, tree, house): stars, hearts, snowflakes, and presents popping or drifting. "Gold stars popping with the music".
 - `dancer` (matrix): a dancing character, the matrix's act for a chorus or a break. "A ghost in icy blue".
 - `picture` (matrix): one of the show's own pictures or GIFs, held, moving, or growing. "A picture held on a matrix".

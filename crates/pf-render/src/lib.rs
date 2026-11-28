@@ -37,6 +37,7 @@ mod geometry;
 mod glsl;
 mod heads;
 mod impact;
+mod leaves;
 mod life;
 mod lightning;
 mod lines;
@@ -65,8 +66,9 @@ pub use audio::{Audio, AudioFill, AudioSource, AudioTrack, RenderContext, follow
 pub use color::{Colors, Rgba};
 pub use effects::{
     Butterfly, Canvas, Chase, Circles, ColorShift, DEFAULT_FRAME_MS, Dancer, EffectTime, Faces, Fan,
-    Fireworks, Garlands, Impact, Life, Lightning, Lines, MAX_METEORS, Morph, Picture, Pinwheel, Plasma,
-    Pulse, RUN_PIXELS, Shade, Shader, Shape, Sing, Snowflakes, Tendril, Text, VuMeter, Wipe, shade_pixel,
+    Fireworks, Garlands, Impact, Leaves, Life, Lightning, Lines, MAX_METEORS, Morph, Picture, Pinwheel,
+    Plasma, Pulse, RUN_PIXELS, Shade, Shader, Shape, Sing, Snowflakes, Tendril, Text, VuMeter, Wipe,
+    shade_pixel,
 };
 pub use geometry::{Members, Pixel, PixelBuffer, SceneGeometry};
 pub use glsl::{

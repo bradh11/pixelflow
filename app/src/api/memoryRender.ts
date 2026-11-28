@@ -500,6 +500,23 @@ function shade(effect: Effect, ms: number, px: Px, seed: number, tracks: TimingT
       ];
       return limbs.some(([ax, ay, bx, by]) => fromLine(x, y, ax, ay, bx, by) < 0.04) ? [body, 1] : [[0, 0, 0], 0];
     }
+    case "leaves": {
+      const fill = num(p, "fillTime", 12), blow = num(p, "blowTime", 3);
+      const at = el % (fill + 0.5 + blow + 0.75);
+      if (at >= fill + 0.5 + blow) return [[0, 0, 0], 0];
+      const gust = Math.max(0, (at - fill - 0.5) / blow);
+      const u = px.u - (p.wind === "left" ? -1 : 1) * gust * gust * 2;
+      const v = px.v - gust * 0.7;
+      if (u < 0 || u > 1 || v < 0) return [[0, 0, 0], 0];
+      const pile = Math.min(1, Math.max(0, (at - 1) / (fill - 1))) * num(p, "pileHeight", 100) / 100;
+      const ix = Math.floor(u * 14 / num(p, "size", 2)), iy = Math.floor(v * 50 / num(p, "size", 2));
+      const leaf = hash(seed + ix, iy);
+      const warm: Rgb[] = [[255, 61, 4], [255, 158, 6], [209, 17, 4], [255, 217, 31], [138, 56, 9]];
+      const color = p.usePalette ? get(leaf * colors.length) : warm[Math.floor(leaf * warm.length)];
+      if (v < pile && leaf > 0.08) return [color, 1];
+      const fall = frac(1 - v - el * num(p, "speed", 0.5) + hash(seed, ix));
+      return [color, at < fill && fall < 0.07 && leaf > 0.45 ? 1 : 0];
+    }
     case "picture": {
       // A small landscape standing in for the file (the engine draws the picture itself): sized
       // by its fit, scrolled or zoomed by its movement, its sun bobbing so it's seen to play.

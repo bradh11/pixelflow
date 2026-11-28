@@ -40,6 +40,7 @@ const HUES: Record<EffectKind, number> = {
   circles: 160,
   pinwheel: 280,
   snowflakes: 200,
+  leaves: 25,
   plasma: 300,
   butterfly: 320,
   garlands: 120,
